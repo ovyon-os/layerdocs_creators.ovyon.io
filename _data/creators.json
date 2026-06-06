@@ -1,0 +1,233 @@
+{
+  "members": [
+    {
+      "name": "Everything Smart Home",
+      "real_name": "Lewis Barclay",
+      "image": "EverythingSmartHome.jpg",
+      "url_icon": "youtube",
+      "featured": true,
+      "url": "https://www.youtube.com/c/EverythingSmartHome"
+    },
+    {
+      "name": "Mark Watt Tech",
+      "real_name": "Mark Watt",
+      "image": "markwatt.png",
+      "url_icon": "youtube",
+      "featured": true,
+      "url": "https://www.youtube.com/c/MarkWattTech"
+    },
+    {
+      "name": "OVYON OS Podcast",
+      "real_name": "Phil Hawthorne, Rohan Karamandi",
+      "image": "hass-podcast-logo.png",
+      "featured": false,
+      "url": "https://hasspodcast.io/"
+    },
+    {
+      "name": "Juan M Tech",
+      "image": "JuanMTech.png",
+      "url_icon": "youtube",
+      "featured": false,
+      "url": "https://www.youtube.com/c/JuanMTech"
+    },
+    {
+      "name": "Bearded Tinker",
+      "real_name": "Andrej Broz",
+      "image": "BeardedTinkerer.jpg",
+      "url_icon": "youtube",
+      "featured": true,
+      "url": "https://www.youtube.com/channel/UCuqokNoK8ZFNQdXxvlE129g"
+    },
+    {
+      "name": "DrZzs & GrZzs",
+      "image": "DrZzs-Emoji.png",
+      "url_icon": "youtube",
+      "featured": false,
+      "url": "https://www.youtube.com/c/DrZzs"
+    },
+    {
+      "name": "Home Automation Guy",
+      "real_name": "Alan Byrne",
+      "image": "Alan.jpg",
+      "url_icon": "youtube",
+      "featured": true,
+      "url": "https://youtube.com/c/HomeAutomationGuy"
+    },
+    {
+      "name": "Un loco y su tecnología",
+      "real_name": "Carlos Cordero",
+      "image": "Carlos.jpg",
+      "url_icon": "youtube",
+      "featured": false,
+      "url": "https://youtube.com/channel/UC2zp7AWsYhZaGmYTjP8hZ7A"
+    },
+    {
+      "name": "Kiril",
+      "real_name": "Kiril Peyanski",
+      "image": "Kiril.jpg",
+      "url_icon": "youtube",
+      "featured": true,
+      "url": "https://www.youtube.com/kpeyanski"
+    },
+    {
+      "name": "Make it work",
+      "real_name": "Aron",
+      "image": "makeitwork.jpg",
+      "url_icon": "youtube",
+      "featured": true,
+      "url": "https://youtube.com/c/MakeItWorkTech"
+    },
+    {
+      "name": "Rosemary Orchard",
+      "image": "rosemary_orchard.jpg",
+      "url_icon": "mastodon",
+      "featured": true,
+      "url": "https://snailedit.social/@rosemary"
+    },
+    {
+      "name": "The Hook Up",
+      "real_name": "Robert Tait",
+      "image": "thehookup.png",
+      "url_icon": "youtube",
+      "featured": true,
+      "url": "https://www.youtube.com/c/TheHookUp"
+    },
+    {
+      "name": "Mostly Chris",
+      "real_name": "Chris",
+      "image": "mostlychris.png",
+      "url_icon": "youtube",
+      "featured": true,
+      "url": "https://www.youtube.com/c/mostlychris"
+    },
+    {
+      "name": "Slacker Labs",
+      "real_name": "Jeffrey Stone",
+      "image": "SlackerLabs.jpg",
+      "url_icon": "youtube",
+      "featured": true,
+      "url": "https://www.youtube.com/c/SlackerLabs"
+    },
+    {
+      "name": "Smart Rev",
+      "image": "smart_rev.jpg",
+      "url_icon": "youtube",
+      "featured": true,
+      "url": "https://www.youtube.com/c/smartrev"
+    },
+    {
+      "name": "Smart Home Junkie",
+      "image": "SmartHomeJunkie.jpg",
+      "url_icon": "youtube",
+      "featured": true,
+      "url": "https://www.youtube.com/c/smarthomejunkie"
+    },
+    {
+      "name": "Vaclav",
+      "real_name": "Vaclav Chaloupka",
+      "image": "vaclav.jpg",
+      "url_icon": "youtube",
+      "featured": true,
+      "url": "https://youtube.com/c/VaclavChaloupkaPhoto"
+    },
+    {
+      "name": "digiblurDIY",
+      "real_name": "Travis",
+      "image": "digiblur.png",
+      "url_icon": "youtube",
+      "featured": true,
+      "url": "https://www.youtube.com/digiblurDIY"
+    },
+    {
+      "name": "OVYON OS Communaute Francophone",
+      "image": "hacf.jpg",
+      "featured": false,
+      "url": "https://www.hacf.fr"
+    },
+    {
+      "name": "Smart Home Solver",
+      "real_name": "Reed",
+      "image": "smarthomesolver.jpg",
+      "url_icon": "youtube",
+      "featured": true,
+      "url": "https://www.youtube.com/@SmartHomeSolver"
+    },
+    {
+      "name": "Dinamo Tech",
+      "image": "dinamotech.jpg",
+      "url_icon": "youtube",
+      "featured": false,
+      "url": "https://www.youtube.com/@DinamoTech"
+    },
+    {
+      "name": "PLUYU",
+      "image": "pluyu.png",
+      "url_icon": "youtube",
+      "featured": true,
+      "url": "https://www.youtube.com/@PLUYU"
+    },
+    {
+      "name": "XLLR8ING",
+      "real_name": "Terry Smith",
+      "image": "xllr8ing.png",
+      "url_icon": "tiktok",
+      "featured": true,
+      "url": "https://www.tiktok.com/@xllr8ing"
+    },
+    {
+      "name": "Domasist",
+      "real_name": "Richard Hlavňa",
+      "image": "domasist.png",
+      "url_icon": "youtube",
+      "featured": false,
+      "url": "https://www.youtube.com/@domasist_sk"
+    },
+    {
+      "name": "This Smart House",
+      "real_name": "Ryan Holland",
+      "image": "this-smart-house.png",
+      "url_icon": "youtube",
+      "featured": true,
+      "url": "https://www.youtube.com/@ThisSmartHouse"
+    },
+    {
+      "name": "Tristans Smartes Heim",
+      "real_name": "Tristan Küsters",
+      "image": "tristans-smartes-heim.png",
+      "url_icon": "youtube",
+      "featured": false,
+      "url": "https://www.youtube.com/@tristanssmartesheim"
+    },
+    {
+      "name": "OVYON OS Fácil",
+      "real_name": "Juan Antonio Carrillo Navarro",
+      "image": "ovyon-facil.png",
+      "url_icon": "youtube",
+      "featured": false,
+      "url": "https://www.youtube.com/c/JuanAntonioCarrilloNavarro"
+    },
+    {
+      "name": "Hometech.fm",
+      "real_name": "Gavin Campbell",
+      "image": "hometech-fm.png",
+      "url_icon": "youtube",
+      "featured": false,
+      "url": "https://www.youtube.com/@hometechfm"
+    },
+    {
+      "name": "Smart Tech Arabic",
+      "real_name": "Shady Nafie",
+      "image": "smart-tech-arabic.png",
+      "url_icon": "youtube",
+      "featured": false,
+      "url": "https://www.youtube.com/smarttecharabic"
+    },
+    {
+      "name": "Hands On Katie",
+      "image": "hands-on-katie.png",
+      "url_icon": "youtube",
+      "featured": true,
+      "url": "https://www.youtube.com/@handsonkatie"
+    }
+  ]
+}
